@@ -1,0 +1,39 @@
+{
+  "w": {
+    "kernel_type": "matern",
+    "nu": 0.5,
+    "lengthscale_prior": [
+      3.0,
+      6.0
+    ],
+    "outputscale_prior": [
+      2.0,
+      0.15
+    ],
+    "name": "Matern-0.5 (default priors)"
+  },
+  "h": {
+    "kernel_type": "rbf",
+    "lengthscale_prior": [
+      2.0,
+      4.0
+    ],
+    "outputscale_prior": [
+      2.0,
+      0.15
+    ],
+    "name": "RBF (short lengthscale)"
+  },
+  "d": {
+    "kernel_type": "rbf",
+    "lengthscale_prior": [
+      3.0,
+      6.0
+    ],
+    "outputscale_prior": [
+      1.5,
+      0.1
+    ],
+    "name": "RBF (low variance)"
+  }
+}

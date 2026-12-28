@@ -1,0 +1,2 @@
+n_beads,n_feasible,base_rate,repeats,folds,bootstrap
+180,53,0.29444444444444445,3,10,2000

@@ -1,0 +1,4 @@
+Output,Kernel,Smoothness ν,Length-scale prior,Output-scale prior,Fitted output scale,Fitted noise variance
+Bead width w,Matérn,0.5,"Gamma(3, 2) (mean 1.50)","Gamma(2, 0.15) (mean 13.3)",0.8330341531763156,0.0197919123382172
+Bead height h,Matérn,1.5,"Gamma(2, 0.5) (mean 4.00)","Gamma(2, 0.15) (mean 13.3)",1.8154543247344,0.0689909549900291
+Penetration depth d,Matérn,1.5,"Gamma(2, 0.5) (mean 4.00)","Gamma(2, 0.15) (mean 13.3)",1.4866209552378735,0.0755738999081811
