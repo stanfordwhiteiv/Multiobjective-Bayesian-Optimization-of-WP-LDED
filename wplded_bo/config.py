@@ -12,8 +12,8 @@ EPS = 1e-10
 
 FEATURE_COLS = ["Power", "Speed", "WireFeed(%)", "PowderGas(L/min)",
                 "PowderFeed(RPM)", "Zheight(mm)", "Amp(A)", "ArGas(%)"]
-FEATURE_LABELS = ["Power (W)", "Speed (mm/min)", "Wire Feed (%)", "Powder Gas (L/min)",
-                  "Powder Feed (RPM)", "Z-height (mm)", "Amp (A)", "Ar Gas (%)"]
+FEATURE_LABELS = ["Power (W)", "Scan speed (mm/min)", "Wire Feed (%)", "Powder Gas (L/min)",
+                  "Powder Feed (RPM)", "Z-height (mm)", "Hot-wire current (A)", "Ar fraction (%)"]
 TARGETS = ["w", "h", "d"]
 
 # The DoE baseline is a random 180-sample subset of the 230-sample DoE, drawn

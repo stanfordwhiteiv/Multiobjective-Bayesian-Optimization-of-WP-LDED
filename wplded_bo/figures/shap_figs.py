@@ -14,7 +14,7 @@ from ..config import FEATURE_LABELS
 from .style import BIGFONT_LABEL, BIGFONT_PANEL, BIGFONT_TICK, apply_style, panel_label
 
 LED_FEATURE_LABELS = ["LED (J/mm)", "Wire Feed (%)", "Powder Gas (L/min)", "Powder Feed (RPM)",
-                      "Z-height (mm)", "Amp (A)", "Ar Gas (%)"]
+                      "Z-height (mm)", "Hot-wire current (A)", "Ar fraction (%)"]
 
 
 def compute_shap(led=False):
